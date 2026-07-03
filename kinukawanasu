@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>絹皮ナス - 愛媛県西条市産 特産ブランド野菜</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts (Noto Sans JP) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght=300;400;500;700;900&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Noto Sans JP', sans-serif;
+    }
+    /* ふんわり浮き出るグラデーションアニメーション */
+    .hero-gradient {
+      background: linear-gradient(135deg, #1e1b4b 0%, #311042 50%, #1e1b4b 100%);
+    }
+  </style>
+</head>
+<body class="bg-stone-50 text-stone-800 leading-relaxed antialiased">
+
+  <!-- ヘッダー / ヒーローセクション -->
+  <header class="relative hero-gradient text-white overflow-hidden py-20 md:py-32">
+    <!-- 背景の優美な和風水玉・水面シミュレーション装飾 -->
+    <div class="absolute inset-0 opacity-20 bg-[radial-gradient(#d8b4fe_1px,transparent_1px)] [background-size:24px_24px]"></div>
+    <div class="absolute -bottom-16 -left-16 w-64 h-64 bg-purple-600/20 rounded-full blur-3xl"></div>
+    <div class="absolute -top-16 -right-16 w-64 h-64 bg-indigo-600/20 rounded-full blur-3xl"></div>
+    
+    <div class="max-w-5xl mx-auto px-6 relative z-10 text-center">
+      <span class="inline-flex items-center gap-2 bg-purple-900/80 border border-purple-500/30 text-purple-200 text-xs md:text-sm font-bold tracking-widest px-4 py-2 rounded-full mb-6 uppercase">
+        <span class="w-2 h-2 rounded-full bg-purple-400 animate-ping"></span>
+        愛媛県西条市産・幻の伝統野菜
+      </span>
+      <!-- メイン見出しを「絹皮ナス」に変更 -->
+      <h1 class="text-5xl md:text-8xl font-black tracking-wider leading-none mb-6 text-transparent bg-clip-text bg-gradient-to-r from-purple-100 via-white to-purple-200">
+        絹皮ナス
+      </h1>
+      <p class="text-lg md:text-2xl text-stone-300 max-w-3xl mx-auto font-light leading-relaxed">
+        まるで果物のような甘み。絹のように、繊細な口溶け。<br>
+        ひとくちかじれば、溢れ出す清らかな名水。五感を震わせる究極のブランド茄子の世界へ。
+      </p>
+    </div>
+  </header>
+
+  <!-- メインコンテンツ -->
+  <main class="max-w-5xl mx-auto px-4 md:px-8 py-16 space-y-24">
+
+    <!-- ビジュアルセクション（画像と高級感のあるフレーム） -->
+    <section class="relative">
+      <div class="absolute inset-0 bg-gradient-to-r from-purple-100 to-indigo-100 rounded-3xl transform -rotate-1 scale-[1.02] -z-10 opacity-70"></div>
+      <div class="bg-white p-4 md:p-6 rounded-3xl shadow-xl border border-stone-100">
+        <div class="relative rounded-2xl overflow-hidden aspect-[16/9] bg-stone-100 shadow-inner group flex items-center justify-center">
+          <!-- メイン画像 -->
+          <img 
+            src="image_c239c1.jpg" 
+            alt="愛媛県西条市産 特産 絹皮ナス" 
+            class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+            onerror="this.style.display='none'; document.getElementById('image-fallback').classList.remove('hidden');"
+          />
+          <!-- 安全な画像エラーハンドリング用のフォールバックUI -->
+          <div id="image-fallback" class="hidden text-center p-8 text-stone-400">
+            <p class="font-bold text-lg">[愛媛県西条市産 特産 絹皮ナスの画像]</p>
+            <p class="text-sm mt-2">（画像が読み込めない場合のプレビュー用表示です）</p>
+          </div>
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent flex flex-col justify-end p-6 md:p-10 pointer-events-none">
+            <span class="text-purple-300 text-xs md:text-sm font-bold tracking-widest mb-1">PRODUCED IN SAIJO</span>
+            <p class="text-white text-lg md:text-2xl font-bold">西条の豊かな大自然と名水に育まれ、美しく輝く「絹皮ナス」</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1. 絹皮ナスの魅力・特徴の説明（ちょうど3文・見やすさを劇的向上） -->
+    <section class="bg-white rounded-[2.5rem] p-8 md:p-16 shadow-lg border border-stone-100/80 relative overflow-hidden">
+      <div class="absolute -top-24 -right-24 w-80 h-80 bg-purple-50 rounded-full -z-10 opacity-60"></div>
+      <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-indigo-50 rounded-full -z-10 opacity-60"></div>
+      
+      <div class="text-center mb-12">
+        <span class="text-purple-800 text-xs font-bold tracking-widest block mb-2">— THE SECRET —</span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-stone-900 tracking-tight">
+          名水が育んだ、奇跡の茄子
+        </h2>
+      </div>
+
+      <!-- 3文をビジュアル要素（1, 2, 3）として美しくカード配置 -->
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- 1文目 -->
+        <div class="relative bg-stone-50/50 p-6 rounded-2xl border border-stone-100">
+          <div class="absolute -top-5 left-6 w-10 h-10 bg-purple-900 text-white rounded-full flex items-center justify-center font-bold text-lg shadow-md">01</div>
+          <div class="pt-4">
+            <h3 class="text-stone-950 font-bold text-lg mb-3">名水「うちぬき」の恵み</h3>
+            <p class="text-stone-600 text-sm md:text-base leading-relaxed">
+              西日本最高峰の石鎚山が育む至高の名水「うちぬき」が自噴する西条市の豊かな風土において、澄んだ水と燦々と降り注ぐ太陽の恵みを一身に浴びてこの絹皮ナスは生まれます。
+            </p>
+          </div>
+        </div>
+
+        <!-- 2文目 -->
+        <div class="relative bg-stone-50/50 p-6 rounded-2xl border border-stone-100">
+          <div class="absolute -top-5 left-6 w-10 h-10 bg-purple-900 text-white rounded-full flex items-center justify-center font-bold text-lg shadow-md">02</div>
+          <div class="pt-4">
+            <h3 class="text-stone-950 font-bold text-lg mb-3">絹皮とリンゴのような果肉</h3>
+            <p class="text-stone-600 text-sm md:text-base leading-relaxed">
+              その名の通り指先が透けるほど「絹のように薄く柔らかな皮」に包まれた内側には、ナス特有のエグみが一切なく、まるで完熟したリンゴのように上品な甘さと驚くほどみずみずしい果肉がぎゅっと詰まっています。
+            </p>
+          </div>
+        </div>
+
+        <!-- 3文目 -->
+        <div class="relative bg-stone-50/50 p-6 rounded-2xl border border-stone-100">
+          <div class="absolute -top-5 left-6 w-10 h-10 bg-purple-900 text-white rounded-full flex items-center justify-center font-bold text-lg shadow-md">03</div>
+          <div class="pt-4">
+            <h3 class="text-stone-950 font-bold text-lg mb-3">ひとくちで虜にする味わい</h3>
+            <p class="text-stone-600 text-sm md:text-base leading-relaxed">
+              溢れる果汁が口いっぱいに広がった瞬間にスッと溶けて消える繊細な食感は、一度味わえば誰しもがその虜になってしまう、まさにこの土地と職人の情熱だけが作り出せる贅沢なご馳走です。
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. おすすめの食べ方・活用方法（厳選3選） -->
+    <section class="space-y-12">
+      <div class="text-center">
+        <span class="text-purple-800 text-xs font-bold tracking-widest block mb-2">— HOW TO EAT —</span>
+        <h2 class="text-3xl md:text-4xl font-extrabold text-stone-900 inline-block relative pb-3">
+          素材を120%楽しむ、極上のレシピ
+          <span class="absolute bottom-0 left-1/2 transform -translate-x-1/2 w-20 h-1 bg-purple-700 rounded-full"></span>
+        </h2>
+        <p class="text-stone-500 mt-3 text-sm md:text-base">極限の薄皮とみずみずしい果肉を味わい尽くす、3つの贅沢レシピ。</p>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-8">
+        <!-- 提案1 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-100/80 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <div class="p-8">
+            <div class="flex items-center gap-2 mb-4">
+              <span class="bg-emerald-50 text-emerald-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">生食</span>
+              <span class="text-stone-400 text-xs">新鮮なうちに</span>
+            </div>
+            <h3 class="text-xl font-bold text-stone-900 mb-4 leading-snug">
+              【溢れる果汁をダイレクトに！朝採れ絹皮ナスの極上お刺身】
+            </h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              薄皮だからこそ、生でそのままガブリと食べられます。水ナスを遥かに凌駕するジューシーさと、リンゴのような澄んだ甘みが口いっぱいに弾けます。
+            </p>
+          </div>
+          <div class="bg-stone-50 px-8 py-4 border-t border-stone-100 text-xs text-stone-500 flex justify-between items-center">
+            <span>相性の良い調味料</span>
+            <span class="font-semibold text-purple-950">オリーブオイル・岩塩・生醤油</span>
+          </div>
+        </div>
+
+        <!-- 提案2 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-100/80 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <div class="p-8">
+            <div class="flex items-center gap-2 mb-4">
+              <span class="bg-amber-50 text-amber-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">加熱</span>
+              <span class="text-stone-400 text-xs">とろける食感</span>
+            </div>
+            <h3 class="text-xl font-bold text-stone-900 mb-4 leading-snug">
+              【お口の中でトロリと溶ける！肉厚スライスのとろ生ステーキ】
+            </h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              熱を加えることで、緻密な果肉が驚くほどクリーミーで滑らかな食感に変化します。皮をまったく感じさせない、なめらかな極上の食感です。
+            </p>
+          </div>
+          <div class="bg-stone-50 px-8 py-4 border-t border-stone-100 text-xs text-stone-500 flex justify-between items-center">
+            <span>相性の良い調味料</span>
+            <span class="font-semibold text-purple-950">バター醤油・田楽味噌</span>
+          </div>
+        </div>
+
+        <!-- 提案3 -->
+        <div class="bg-white rounded-2xl overflow-hidden shadow-md border border-stone-100/80 hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between">
+          <div class="p-8">
+            <div class="flex items-center gap-2 mb-4">
+              <span class="bg-indigo-50 text-indigo-700 text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">伝統</span>
+              <span class="text-stone-400 text-xs">お出汁が染みる</span>
+            </div>
+            <h3 class="text-xl font-bold text-stone-900 mb-4 leading-snug">
+              【出汁を極限まで吸い込む！絹皮ナスの贅沢お浸し】
+            </h3>
+            <p class="text-stone-600 text-sm leading-relaxed">
+              絹皮ナスのきめ細かく極薄な果肉が、冷たい出汁を限界まで吸収。お箸を入れると、出汁とナスの深い甘みが「じゅわっ」と溢れ出します。
+            </p>
+          </div>
+          <div class="bg-stone-50 px-8 py-4 border-t border-stone-100 text-xs text-stone-500 flex justify-between items-center">
+            <span>相性の良い調味料</span>
+            <span class="font-semibold text-purple-950">冷やし和風出汁・おろし生姜</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. 基本情報のまとめ（美しく読みやすい表形式） -->
+    <section class="bg-stone-900 text-white rounded-[2rem] p-8 md:p-14 shadow-2xl relative overflow-hidden">
+      <!-- 装飾用背景サークル -->
+      <div class="absolute -bottom-10 -right-10 w-40 h-40 bg-purple-800/20 rounded-full blur-2xl"></div>
+      
+      <div class="flex flex-col md:flex-row md:items-center justify-between border-b border-stone-800 pb-8 mb-8">
+        <div>
+          <span class="text-purple-400 text-xs font-bold tracking-widest block mb-1">DATA SHEET</span>
+          <h2 class="text-2xl md:text-3xl font-extrabold tracking-tight">絹皮ナスの基本スペック</h2>
+        </div>
+        <div class="text-stone-400 text-xs md:text-sm mt-2 md:mt-0">
+          詳細な仕様と栽培背景
+        </div>
+      </div>
+      
+      <div class="divide-y divide-stone-800">
+        <!-- 行1 -->
+        <div class="grid md:grid-cols-4 py-6 gap-2 md:gap-6 items-start">
+          <div class="font-bold text-purple-300 text-lg">旬の時期</div>
+          <div class="md:col-span-3 text-stone-200">
+            <p class="font-semibold text-white text-lg">6月下旬 〜 10月中旬</p>
+            <p class="text-xs text-stone-400 mt-1 leading-relaxed">
+              特に夏の最盛期は、水分量が最も多くなり、みずみずしさと甘みが最高のピークを迎えます。
+            </p>
+          </div>
+        </div>
+
+        <!-- 行2 -->
+        <div class="grid md:grid-cols-4 py-6 gap-2 md:gap-6 items-start">
+          <div class="font-bold text-purple-300 text-lg">主な産地</div>
+          <div class="md:col-span-3 text-stone-200">
+            <p class="font-semibold text-white text-lg">愛媛県西条市</p>
+            <p class="text-xs text-stone-400 mt-1 leading-relaxed">
+              名水百選「うちぬき」が自噴する「水の都」。山々から流れる名水が土地を潤し、最高のナスを育てます。
+            </p>
+          </div>
+        </div>
+
+        <!-- 行3 -->
+        <div class="grid md:grid-cols-4 py-6 gap-2 md:gap-6 items-start">
+          <div class="font-bold text-purple-300 text-lg">特徴・サイズ</div>
+          <div class="md:col-span-3 text-stone-200 leading-relaxed text-sm md:text-base">
+            <p class="font-semibold text-white text-lg mb-1">大ぶりの美しい「巾着・丸型」</p>
+            一般的な茄子よりも一回り大きく、ふっくらした形をしています。皮が極限まで薄いためにとてもデリケートで、僅かな風でも傷がついてしまうため、徹底的なこだわり管理のもとで大切に育てられています。
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- フッター -->
+  <footer class="bg-stone-950 text-stone-500 text-xs py-10 text-center border-t border-stone-900">
+    <p class="mb-2">産地直送 | 愛媛県西条市ブランド特選野菜</p>
+    <p class="opacity-60">&copy; 2026 Saijo Kinukawa Nasu Promotion Association. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
